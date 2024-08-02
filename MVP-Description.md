@@ -4,12 +4,12 @@ The existing version of "Recetario" provides core functionalities, enabling rest
 
 ## Key Features of the MVP:
 
- Recipe Management:
+1. Recipe Management:
       Administrators can log in to "Recetario" to manage their recipe collections.
         They can view a list of all recipes, create new recipes, and edit or delete existing ones.
         The application allows them to specify the ingredients and preparation steps for each recipe.
 
-    Ingredient Management:
+2. Ingredient Management:
         Administrators can manage the list of ingredients available in the system.
         They can add new ingredients, edit existing ingredient information, and remove unused ingredients.
         The application provides an up-to-date list of ingredients that can be used in recipes.
