@@ -10,15 +10,15 @@ The existing version of "Recetario" provides core functionalities, enabling rest
         The application allows them to specify the ingredients and preparation steps for each recipe.
 
 2. Ingredient Management:
-        Administrators can manage the list of ingredients available in the system.
-        They can add new ingredients, edit existing ingredient information, and remove unused ingredients.
+* Administrators can manage the list of ingredients available in the system.
+* They can add new ingredients, edit existing ingredient information, and remove unused ingredients.
         The application provides an up-to-date list of ingredients that can be used in recipes.
 
     Dynamic Ingredient Calculation:
         The system can calculate the required quantities of ingredients based on the number of servings needed.
         This feature helps in scaling recipes according to the number of people being served.
 
-Future Development Goals:
+## Future Development Goals:
 
     User Account Management for Administrators:
     Administrators should be able to create and manage their accounts, update their personal information, and securely log in and out of the application.
