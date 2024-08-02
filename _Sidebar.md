@@ -9,6 +9,7 @@
 
 #### User Story Map
 * [User Story Map](User-Story-Map)
+* [What are User Stories](What-are-User-Stories)
 ----------
 #### Work Flow
 * [Git Flow](Git-Flow)
