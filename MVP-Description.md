@@ -4,6 +4,9 @@
 
 The existing version of "Recetario" provides core functionalities, enabling restaurant administrators to log in, view, and manage their recipes. The functionalities include creating, editing, deleting, and preparing recipes for a specified number of people. Administrators can also manage the ingredients list, including adding, editing, and deleting ingredients, ensuring that the recipes are always updated and relevant to the restaurant's offerings.
 
+![image](https://github.com/user-attachments/assets/aa368b07-d8b9-4ad9-8e39-c0ce2ebf5bc6)
+
+
 ## Key Features of the MVP
 
 1. **Recipe Management**
