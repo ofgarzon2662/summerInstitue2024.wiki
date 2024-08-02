@@ -2,6 +2,9 @@
 
 After an in-depth and dynamic brainstorming session with our business analysts, security experts, chefs, restaurant administrators, product owners, and valued clients, we've crafted an exciting lineup of User Stories for the upcoming 2-week Sprint. This collaborative effort has inspired us to push the boundaries of our project and deliver features that truly resonate with our users. We're thrilled to dive into this sprint and bring these new ideas to life!
 
+![image](https://github.com/user-attachments/assets/9c6f9604-59f9-4f45-9430-c1c92b56b702)
+
+
 
 | Code   | Name                 | Detail                                                                                     |
 |--------|----------------------|--------------------------------------------------------------------------------------------|
