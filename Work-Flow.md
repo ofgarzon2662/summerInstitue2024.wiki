@@ -4,8 +4,9 @@
 
 | Name | Location (url/directory) | Purpose |
 |------------------------|--------------|-----------------|
-|MISW4201-202314-Frontend-Group02|https://github.com/MISW-4201-ProcesosDesarrolloAgil/MISW4201-202314-Frontend-Grupo02|Remote repository management for the frontend application of Recetario|
-|MISW4201-202314-Backend-Group02|https://github.com/MISW-4201-ProcesosDesarrolloAgil/MISW4201-202314-Backend-Grupo02|Remote repository management for the backend application of Recetario|
+|FrontEnd|https://github.com/ofgarzon2662/summerInstitue2024|Remote repository management for the frontend application of Recetario|
+
+
 
 ## Branches
 
