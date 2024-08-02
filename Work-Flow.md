@@ -4,7 +4,7 @@
 
 | Name | Location (url/directory) | Purpose |
 |------------------------|--------------|-----------------|
-|FrontEnd|https://github.com/ofgarzon2662/summerInstitue2024|Remote repository management for the frontend application of Recetario|
+|Front End|https://github.com/ofgarzon2662/summerInstitue2024|Remote repository management for the frontend application of Recetario|
 |Back End|https://github.com/ofgarzon2662/summerInstitue2024|Remote repository management for the Backend application of Recetario|
 
 
