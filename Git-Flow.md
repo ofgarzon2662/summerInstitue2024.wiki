@@ -1,7 +1,7 @@
-# Understanding GitHub Flow
-## A Modern Approach to Branching
+# Understanding Git Flow
 
-GitHub Flow is a streamlined and agile branching strategy designed for the fast-paced world of web development. It focuses on rapid iterations and swift deployments, eliminating the complexity of traditional multi-branch workflows like Git Flow. The core philosophy of GitHub Flow is simple: **“The main branch should always be deployable.”**
+
+![image](https://github.com/user-attachments/assets/e497d572-d356-4e58-bf98-4e22c4ba0f97)
 
 ## How It Works
 
