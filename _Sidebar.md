@@ -12,10 +12,12 @@
 * [What are User Stories](What-are-User-Stories)
 * [Recetario App User Stories](Recetario-App-User-Stories)
 ----------
+#### Sprint 1
+----------
+
 #### Work Flow
 * [Git Flow](Git-Flow)
 * [Work Flow Agreement](Work-Flow-Agreement)
-
 
 ----------
 
