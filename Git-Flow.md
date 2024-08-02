@@ -8,3 +8,23 @@
 1. Start a new functionality/feature
 
    When starting the development of a new functionality, a branch is created from the develop branch. It is recommended to name the branch after the functionality.
+
+2. Error in Production - Nasty bug appears.
+
+If a critical error occurs in production, a hotfix branch is created from the latest version of the master branch. The error is then fixed in this branch.
+
+3. When the correction is completed, it is integrated into the main branch, creating a new version.
+
+4. The branch in which the error was resolved is also merged into the develop branch.
+
+5. COMPLETION OF NEW FUNCTIONALITY
+
+Upon completing a new functionality, the functionality branch is integrated into the develop branch. It is recommended to fetch the latest version of the develop branch to resolve conflicts before merging the functionality into develop.
+
+6. NEW VERSION RELEASE
+
+When a new version is to be released, a release branch is created where tests are conducted, and any potential errors are corrected.
+
+7. The fixed errors are also updated in the develop branch by merging the release branch into the develop branch.
+
+8. When the version is ready, it is published to the master branch by merging the release branch into the master branch.
