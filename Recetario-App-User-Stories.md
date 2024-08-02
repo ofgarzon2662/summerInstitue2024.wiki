@@ -1,0 +1,14 @@
+| Code   | Name                 | Detail                                                                                     |
+|--------|----------------------|--------------------------------------------------------------------------------------------|
+| HU000  | Log in to Recetario  | As a Restaurant Administrator, I want to log in to Recetario to view and manage my recipes. |
+| HU001  | Log out of Recetario | As a Restaurant Administrator, I want to log out of Recetario to block unauthorized access to my recipes. |
+| HU002  | Register user in Recetario | As a Restaurant Administrator, I want to create a new account in Recetario to manage my recipes' information. |
+| HU003  | View recipe list     | As a Restaurant Administrator, I want to view the list of recipes I have in Recetario to determine which recipes I can use in my restaurant. |
+| HU004  | Add recipe           | As a Restaurant Administrator, I want to add a recipe to determine the ingredients and preparation steps, and to increase the variety of recipes available in my restaurant. |
+| HU005  | Edit recipe          | As a Restaurant Administrator, I want to edit a recipe to improve the information related to its preparation and ingredients. |
+| HU006  | Delete recipe        | As a Restaurant Administrator, I want to delete a recipe so that it is not considered among the possible recipes in my restaurant. |
+| HU007  | Prepare recipe for a number of people | As a Restaurant Administrator, I want to view the preparation of a recipe for a specific number of people to determine the proportional quantity of ingredients needed per serving and to see its preparation. |
+| HU008  | View ingredient list | As a Restaurant Administrator, I want to view the list of ingredients in Recetario to know which ingredients I can use in my recipes. |
+| HU009  | Add ingredient       | As a Restaurant Administrator, I want to add an ingredient to Recetario to have more ingredients available for my recipes. |
+| HU010  | Edit ingredient      | As a Restaurant Administrator, I want to edit an ingredient's information to update its details and keep this information present for preparing my recipes. |
+| HU011  | Delete ingredient    | As a Restaurant Administrator, I want to delete an ingredient from Recetario to update the list of available ingredients and remove those no longer in use. |
