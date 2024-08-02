@@ -23,6 +23,9 @@ The existing version of "Recetario" provides core functionalities, enabling rest
    - The system can calculate the required quantities of ingredients based on the number of servings needed.
    - This feature helps in scaling recipes according to the number of people being served.
 
+![image](https://github.com/user-attachments/assets/4254dfbc-8eb5-4cdd-8157-6bfea90a08aa)
+
+
 ## Future Development Goals
 
 1. **User Account Management for Administrators**
