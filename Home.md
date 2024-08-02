@@ -3,3 +3,9 @@ Welcome to the SummerInstitute2024 wiki!
 This is your go-to resource for all the documentation and artifacts that will guide you through this session. We'll dive deep into GitHub functionalities beyond the CLI to help you elevate your productivity to new heights.
 
 Let's get into it and make the most of this productive experience!
+
+# Context
+
+Introducing "Recetario" – your ultimate app for restaurant management! Our current version lets admins handle ingredients and recipes, with features like recipe editing, ingredient lists, and a handy calculator for portion adjustments.
+
+Now, we're leveling up! Manage a chain of restaurants with dedicated chefs, create weekly menus, and optimize ingredient procurement with advanced analytics. Get ready to revolutionize your culinary operations!
