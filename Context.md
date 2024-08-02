@@ -1,6 +1,6 @@
 # Context
 
-Introducing "Recetario" – your ultimate app for restaurant management! Our current version lets admins handle ingredients and recipes, with features like recipe editing, ingredient lists, and a handy calculator for portion adjustments.
+Introducing "Recetario" – your ultimate app for restaurant management! Our current version lets Managers handle ingredients and recipes, with features like recipe editing, ingredient lists, and a handy calculator for portion adjustments.
 
 Now, we're leveling up! Manage a chain of restaurants with dedicated chefs, create weekly menus, and optimize ingredient procurement with advanced analytics. Get ready to revolutionize your culinary operations!
 
