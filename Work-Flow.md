@@ -1,4 +1,4 @@
-### Workflow: GitHub Flow
+### Workflow: Git Flow
 
 ## Repositories
 
