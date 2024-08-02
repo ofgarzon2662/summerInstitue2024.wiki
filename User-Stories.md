@@ -1,3 +1,9 @@
+# What is a User Story?
+
+A User Story is a brief and simple description of a feature or functionality from the perspective of an end user. It typically follows the format: "As a [user], I want [goal] so that [benefit]." This format helps to clearly define who the user is, what they want to accomplish, and why it is important. User Stories are used in agile development to capture requirements and guide the development process. They focus on delivering value to the user and are written in a language that is easily understandable by all stakeholders, including developers, testers, and product owners.
+
+
+
 | Code   | Name                 | Detail                                                                                     |
 |--------|----------------------|--------------------------------------------------------------------------------------------|
 | HU000  | Log in to Recetario  | As a Restaurant Administrator, I want to log in to Recetario to view and manage my recipes. |
