@@ -11,6 +11,7 @@
 * [User Story Map](User-Story-Map)
 ----------
 #### Work Flow
+* [GitHub WorkFlow](GitHub-WorkFlow)
 * [Work Flow](Work-Flow)
 ----------
 
