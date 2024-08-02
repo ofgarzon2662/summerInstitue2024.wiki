@@ -12,7 +12,7 @@
 ----------
 #### Work Flow
 * [Work Flow](Work-Flow)
-* [Git WorkFlow](Git-WorkFlow)
+* [Git Flow](Git-Flow)
 
 ----------
 
