@@ -7,5 +7,4 @@ Let's get into it and make the most of this productive experience!
 ![05cbfadaf79c9c23ba342f05ffc48e4e](https://github.com/user-attachments/assets/1f1d1a73-6aa1-4063-8352-903ac0a2266e)
 
 
-1. [Context](https://github.com/ofgarzon2662/summerInstitue2024/wiki/Context) 
 
