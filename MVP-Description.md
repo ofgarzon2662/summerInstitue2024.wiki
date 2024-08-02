@@ -1,4 +1,4 @@
-# Recetario Web Application Development
+# Recetario App
 
 4201Software is developing a web application named "Recetario," which aims to allow restaurant administrators to manage their recipes, preparations, and ingredients. The web application is an extension of the initial concept and is targeted at a wider audience, including various restaurants.
 
