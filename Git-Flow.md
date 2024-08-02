@@ -1,3 +1,5 @@
+Git Flow is a Git branching model that organizes project development with distinct branches for features, releases, and hotfixes. It ensures a structured workflow, maintaining stability in the main and develop branches for production-ready and integration code.
+
 # Understanding Git Flow
 
 ![image](https://github.com/user-attachments/assets/e497d572-d356-4e58-bf98-4e22c4ba0f97)
