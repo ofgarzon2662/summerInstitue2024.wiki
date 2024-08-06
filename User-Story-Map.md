@@ -1,1 +1,1 @@
-![cb02107c52502ae5c071335302c170a5](https://github.com/user-attachments/assets/52607ccd-23c6-4311-9d5c-d7e694655d51)
+![User Story Map](https://github.com/user-attachments/assets/ce0de11c-241e-416a-99fc-d97cf39c7044)
