@@ -15,6 +15,7 @@
 #### Sprint 1
 
 * [User Stories for Sprint 1](Sprint-1)
+** [H004 - Add a Recipe]
 ----------
 
 #### Work Flow
