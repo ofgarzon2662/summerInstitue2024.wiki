@@ -17,7 +17,7 @@
 * [User Stories for Sprint 1](Sprint-1)
 * [US004 - Add a Recipe](US004-‐-Add-a-Recipe-detail)
 * [US008 - View Ingredient list](US008-‐-View-ingredient-list)
-* [Arquitectural Desing for the solution]()
+* [Solution's Architectural Design]()
 ----------
 
 #### Work Flow
