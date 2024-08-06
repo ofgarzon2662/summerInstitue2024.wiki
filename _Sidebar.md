@@ -8,8 +8,8 @@
 ----------
 
 #### User Story Map
-* [User Story Map](User-Story-Map)
 * [What are User Stories](What-are-User-Stories)
+* [User Story Map](User-Story-Map)
 * [Recetario App User Stories](Recetario-App-User-Stories)
 ----------
 #### Sprint 1
