@@ -13,6 +13,8 @@
 * [Recetario App User Stories](Recetario-App-User-Stories)
 ----------
 #### Sprint 1
+
+* [User Stories for Sprint 1](Sprint-1)
 ----------
 
 #### Work Flow
