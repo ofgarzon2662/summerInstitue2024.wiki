@@ -16,6 +16,7 @@
 
 * [User Stories for Sprint 1](Sprint-1)
 * [H004 - Add a Recipe](HU004-‐-Add-a-Recipe)
+* [H008 - View Ingredient list](HU008-‐-View-ingredient-list)
 ----------
 
 #### Work Flow
