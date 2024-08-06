@@ -5,7 +5,10 @@
 
 ## Mock Ups
 
+### New Recipe
 ![5e6c979e9fff2db115d83fffa31bb50a](https://github.com/user-attachments/assets/c7692391-a609-4282-a25a-b5e99a00cac3)
+
+### Modify old recipe
 
 ![0255156a0ca0dd98a54695dbc1f28aa9](https://github.com/user-attachments/assets/87bb95fd-830f-429d-96d9-17c4b7741858)
 
