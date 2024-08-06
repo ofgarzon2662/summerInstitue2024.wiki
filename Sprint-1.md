@@ -9,6 +9,6 @@ After an in-depth and dynamic brainstorming session with our business analysts, 
 | Code   | Name                 | Detail                                                                                     |
 |--------|----------------------|--------------------------------------------------------------------------------------------|
 | [HU004](HU004-‐-Add-a-Recipe-detail)  | Add recipe           | As a Restaurant Manager, I want to add a recipe to determine the ingredients and preparation steps, and to increase the variety of recipes available in my restaurant. |
-| HU008  | View ingredient list | As a Restaurant Manager, I want to view the list of ingredients in Recetario to know which ingredients I can use in my recipes. |
+| [HU008](HU008-‐-View-ingredient-list)  | View ingredient list | As a Restaurant Manager, I want to view the list of ingredients in Recetario to know which ingredients I can use in my recipes. |
 | HU009  | Add ingredient       | As a Restaurant Manager, I want to add an ingredient to Recetario to have more ingredients available for my recipes. |
 | HU010  | Edit ingredient      | As a Restaurant Manager, I want to edit an ingredient's information to update its details and keep this information present for preparing my recipes. |
